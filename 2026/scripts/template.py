@@ -13,10 +13,8 @@ from datetime import datetime
 def part1(_in):
     pass
 
-
 def part2(_in):
     pass
-
 
 def get_input(filename: str):
     with open(filename, "r") as f:
@@ -26,7 +24,6 @@ def get_input(filename: str):
             if line.split()
         ]
     return _in
-
 
 def benchmark(name: str, func, *_in) -> None:
     """
